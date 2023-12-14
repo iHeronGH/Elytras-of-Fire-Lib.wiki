@@ -109,7 +109,7 @@ Predicates located here deal with mainhand checking. By default, 3 files are inc
 
 ---
 
-#### movement/.../\<predicate>.json
+# Movement
 
 Predicates located here deal with movement checking. By default, 6 files are included, each checking for general and player-specific movement types.
 
