@@ -17,7 +17,7 @@ Predicates located here deal with determining whether a player has used an abili
 
 ## Primary Used
 
-Determines whether a player has used their primary ability item.
+**`primary_used.json`** determines whether a player has used their primary ability item.
 
 ```text
 📦 eoflib:predicates
@@ -27,7 +27,7 @@ Determines whether a player has used their primary ability item.
 
 ## Secondary Used
 
-Determines whether a player has used their secondary ability item.
+**`secondary_used.json`** determines whether a player has used their secondary ability item.
 
 ```text
 📦 eoflib:predicates
@@ -37,7 +37,7 @@ Determines whether a player has used their secondary ability item.
 
 ## Tertiary Used
 
-Determines whether a player has used their tertiary ability item.
+**`tertiary_used.json`** determines whether a player has used their tertiary ability item.
 
 ```text
 📦 eoflib:predicates
@@ -84,7 +84,7 @@ Predicates located here deal with location checking. By default, 2 files are inc
 
 ## Water
 
-**`water.json`** checks for players standing on or in water (or waterlogged blocks.)
+**`water.json`** checks for players standing on or in water (or waterlogged blocks).
 
 ```text
 📦 eoflib:predicates
@@ -113,14 +113,63 @@ Predicates located here deal with mainhand checking. By default, 3 files are inc
 
 Predicates located here deal with movement checking. By default, 6 files are included, each checking for general and player-specific movement types.
 
+## Elytra Flight
+
+**`elytra_flight.json`** checks for players that have their elytra actively in use.
+
 ```text
 📦 eoflib:predicates
 └ 📁 movement
-  ├ 📄 elytra_flight.json
-  ├ 📄 ground_sneak.json
-  ├ 📄 on_ground.json
-  ├ 📄 sneak.json
-  ├ 📄 sprint.json
+  └ 📄 elytra_flight.json
+```
+
+## Ground Sneak
+
+**`ground_sneak.json`** checks for players that are both sneaking and making contact with the ground.
+
+```text
+📦 eoflib:predicates
+└ 📁 movement
+  └ 📄 ground_sneak.json
+```
+
+## On Ground
+
+**`on_ground.json`** checks for players that are making contact with the ground.
+
+```text
+📦 eoflib:predicates
+└ 📁 movement
+  └ 📄 on_ground.json
+```
+
+## Sneak
+
+**`sneak.json`** checks for players that are sneaking.
+
+```text
+📦 eoflib:predicates
+└ 📁 movement
+  └ 📄 sneak.json
+```
+
+## Sprint
+
+**`sprint.json`** checks for players that are [sprinting](https://minecraft.wiki/w/Sprinting#Activating).
+
+```text
+📦 eoflib:predicates
+└ 📁 movement
+  └ 📄 sprint.json
+```
+
+## Swim
+
+**`swim.json`** checks for players that are [swimming](https://minecraft.wiki/w/Swimming#Control).
+
+```text
+📦 eoflib:predicates
+└ 📁 movement
   └ 📄 swim.json
 ```
 
@@ -132,7 +181,7 @@ Predicates located here deal with resolving settings set by administrators. By d
 
 ## Admin Settings
 
-Predicates located here deal with resolving Admin Settings. By default, 8 files are included, each testing for 
+Predicates located here deal with resolving Admin Settings. By default, 8 files are included, each resolving how their respective Admin Settings are configured.
 
 ```text
 📦 eoflib:predicates
@@ -152,7 +201,7 @@ Predicates located here deal with resolving Admin Settings. By default, 8 files 
 
 ## Uninstall Settings
 
-Predicates located here deal with resolving Uninstall Settings. By default, 4 files are included.
+Predicates located here deal with resolving Uninstall Settings. By default, 4 files are included, each resolving how their respective Uninstall Settings are configured.
 
 ```text
 📦 eoflib:predicates
