@@ -11,7 +11,7 @@ Elytras of Fire Lib comes with 9 advancements.
 └ 📄 ability_used.json
 ```
 
----
+
 
 # Death
 
@@ -28,7 +28,7 @@ Elytras of Fire Lib comes with 9 advancements.
 └ 📄 death.json
 ```
 
----
+
 
 # Dragon
 
@@ -46,7 +46,7 @@ Elytras of Fire Lib comes with 9 advancements.
 └ 📄 dragon.json
 ```
 
----
+
 
 # Ignited
 
@@ -64,7 +64,7 @@ Elytras of Fire Lib comes with 9 advancements.
 └ 📄 ignited.json
 ```
 
----
+
 
 # New ID
 
@@ -85,7 +85,7 @@ Elytras of Fire Lib comes with 9 advancements.
 └ 📄 new_id.json
 ```
 
----
+
 
 # Rejoin
 
@@ -106,7 +106,7 @@ Elytras of Fire Lib comes with 9 advancements.
 └ 📄 rejoin.json
 ```
 
----
+
 
 # Ricardo Report
 
@@ -117,7 +117,7 @@ Elytras of Fire Lib comes with 9 advancements.
 └ 📄 ricardo_report.json
 ```
 
----
+
 
 # Root
 
@@ -135,7 +135,7 @@ Elytras of Fire Lib comes with 9 advancements.
 └ 📄 root.json
 ```
 
----
+
 
 # Trigger
 
