@@ -4,7 +4,7 @@ Elytras of Fire Lib comes with 9 advancements:
 
 # Ability Used
 
-[**`ability_used.json`**](https://github.com/iHeronGH/Elytras-of-Fire-Lib/blob/main/EoFLib%20v1.0.0/data/eoflib/advancements/ability_used.json) is an advancement that is rewarded to players who have right-clicked their ability item — not necessarily activating said ability, but solely using the item. **`ability_used.json`** can be hooked into by adding your functions to your datapack's **`eoflib:reset/abilities.json`** function tag. Note that functions triggered via this advancement will activate one game tick after this advancement is rewarded to properly reset used abilities. **Do not overwrite/add the file to Elytras of Fire Lib.**
+[**`ability_used.json`**](https://github.com/iHeronGH/Elytras-of-Fire-Lib/blob/main/EoFLib%20v1.0.0/data/eoflib/advancements/ability_used.json) is an advancement that is rewarded to players who have right-clicked their ability item — not necessarily activating said ability, but solely using the item. **`ability_used.json`** can be hooked into by adding your functions to your datapack's [**`eoflib:reset/abilities.json`**](https://github.com/iHeronGH/Elytras-of-Fire-Lib/blob/main/EoFLib%20v1.0.0/data/eoflib/tags/functions/reset/abilities.json) function tag. Note that functions triggered via this advancement will activate one game tick after this advancement is rewarded to properly reset used abilities. **Do not overwrite/add the file to Elytras of Fire Lib.**
 
 ```text
 📦 eoflib:advancements
