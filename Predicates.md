@@ -2,13 +2,28 @@ Elytras of Fire Lib comes with many predicates for other DLCs to hook into:
 
 ---
 
+# Damage
+
+Predicates here check for damage conditions on entities, such as if an entity is on fire or has recently been damaged.
+
 ## On Fire
 
 **`on_fire.json`** checks if an entity is on fire.
 
 ```text
 📦 eoflib:predicates
-└ 📄 on_fire.json
+└ 📁 damage
+  └ 📄 on_fire.json
+```
+
+## Recent
+
+**`recentjson`** checks if an entity was hit during the same tick as the check.
+
+```text
+📦 eoflib:predicates
+└ 📁 damage
+  └ 📄 recent.json
 ```
 
 # Abilities
