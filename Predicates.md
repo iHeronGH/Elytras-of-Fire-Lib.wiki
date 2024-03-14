@@ -58,21 +58,38 @@ Predicates here check entities to classify them by whether or not they can be af
 
 # Inventory
 
-Predicates located here deal with inventory checking. By default, 9 files are included, each checking a specific hotbar slot to see if it is unoccupied.
+Predicates located here deal with inventory checking. By default, 12 files are included.
+
+## Hotbar
+
+Predicates located here deal with checking hotbar slots. By default, 9 files are included, each one checking if each individual slot of the hotbar is unoccupied.
 
 ```text
 📦 eoflib:predicates
 └ 📁 inventory
-  └ 📁 empty
-    ├ 📄 slot_0.json
-    ├ 📄 slot_1.json
-    ├ 📄 slot_2.json
-    ├ 📄 slot_3.json
-    ├ 📄 slot_4.json
-    ├ 📄 slot_5.json
-    ├ 📄 slot_6.json
-    ├ 📄 slot_7.json
-    └ 📄 slot_8.json
+  └ 📁 hotbar
+    ├ 📄 slot_0_empty.json
+    ├ 📄 slot_1_empty.json
+    ├ 📄 slot_2_empty.json
+    ├ 📄 slot_3_empty.json
+    ├ 📄 slot_4_empty.json
+    ├ 📄 slot_5_empty.json
+    ├ 📄 slot_6_empty.json
+    ├ 📄 slot_7_empty.json
+    └ 📄 slot_8_empty.json
+```
+
+## Mainhand
+
+Predicates located here deal with mainhand checking. By default, 3 files are included, each checking whether a player is holding either a primary, secondary, or tertiary ability in their mainhand.
+
+```text
+📦 eoflib:predicates
+└ 📁 mainhand
+  └ 📁 ability
+    ├ 📄 primary.json
+    ├ 📄 secondary.json
+    └ 📄 tertiary.json
 ```
 
 ---
@@ -90,21 +107,6 @@ Predicates located here deal with location checking. By default, 2 files are inc
 └ 📁 location
   ├ 📄 submerged_in_water.json
   └ 📄 water.json
-```
-
----
-
-# Mainhand
-
-Predicates located here deal with mainhand checking. By default, 3 files are included, each checking whether a player is holding either a primary, secondary, or tertiary ability in their mainhand.
-
-```text
-📦 eoflib:predicates
-└ 📁 mainhand
-  └ 📁 ability
-    ├ 📄 primary.json
-    ├ 📄 secondary.json
-    └ 📄 tertiary.json
 ```
 
 ---
