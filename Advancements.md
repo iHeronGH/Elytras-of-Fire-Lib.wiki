@@ -70,9 +70,30 @@ Elytras of Fire Lib comes with 9 advancements:
 
 ---
 
+# Projectile Fired
+
+[**`projectile_fired.json`**](https://github.com/iHeronGH/Elytras-of-Fire-Lib/blob/main/EoFLib%20v1.0.0/data/eoflib/advancements/projectile_fired.json) is an advancement that is rewarded to players who have executed an action resulting in a projectile firing from their entity (i.e. using an egg, ender pearl, or snowball or firing a crossbow or bow, etc.). **`projectile_fired.json`** can be hooked into by adding your functions to your datapack's [**`eoflib:tags/functions/projectile_fired.json`**](https://github.com/iHeronGH/Elytras-of-Fire-Lib/blob/main/EoFLib%20v1.0.0/data/eoflib/tags/functions/projectile_fired.json) function tag. **Do not overwrite/add the file to Elytras of Fire Lib.**
+
+```json
+{
+  "replace": false,
+  "values": [
+    "namespace:function/path/here",
+    ...
+  ]
+}
+```
+
+```text
+📦 eoflib:advancements
+└ 📄 projectile_fired.json
+```
+
+---
+
 # Rejoin
 
-[**`rejoin.json`**](https://github.com/iHeronGH/Elytras-of-Fire-Lib/blob/main/EoFLib%20v1.0.0/data/eoflib/advancements/rejoin.json) is an advancement that is activated when a player rejoins the world or server. Most commonly, this is used to reactivate schedules that require players present on the server such as tribe effects and passive abilities. **`rejoin.json`** can be hooked into by adding your functions to your datapack's [**`eoflib:tags/functions/rejoin.json`**](https://github.com/iHeronGH/Elytras-of-Fire-Lib/blob/main/EoFLib%20v1.0.0/data/eoflib/tags/functions/rejoin.json) function tag. **Do not overwrite/add the file to Elytras of Fire Lib.**
+[**`rejoin.json`**](https://github.com/iHeronGH/Elytras-of-Fire-Lib/blob/main/EoFLib%20v1.0.0/data/eoflib/advancements/rejoin.json) is an advancement that is activated when a player rejoins the world or server. Most commonly, this is used to reactivate schedules that require players present on the server such as tribe effects, passive abilities, and ability cooldowns. **`rejoin.json`** can be hooked into by adding your functions to your datapack's [**`eoflib:tags/functions/rejoin.json`**](https://github.com/iHeronGH/Elytras-of-Fire-Lib/blob/main/EoFLib%20v1.0.0/data/eoflib/tags/functions/rejoin.json) function tag. **Do not overwrite/add the file to Elytras of Fire Lib.**
 
 ```json
 {
